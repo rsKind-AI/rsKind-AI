@@ -298,15 +298,18 @@ textarea {
 .status-pill {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
   gap: 8px;
   padding: 6px 14px;
   border-radius: var(--radius-pill);
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid var(--border-subtle);
-  font-size: 0.8rem;
+  font-size: clamp(0.7rem, 2.4vw, 0.8rem);
   font-weight: 500;
   color: var(--text-secondary);
   max-width: 100%;
+  text-align: center;
 }
 
 .status-dot {
@@ -320,27 +323,28 @@ textarea {
 
 /* Hero Section */
 .hero {
-  padding-block: clamp(36px, 6vw, 72px) clamp(28px, 5vw, 56px);
+  padding-block: clamp(36px, 7vw, 84px) clamp(32px, 5vw, 60px);
 }
 
-.hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
-  gap: clamp(28px, 5vw, 52px);
+.hero-centered {
+  max-width: 820px;
+  margin-inline: auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
   align-items: center;
-}
-
-.hero-content {
   min-width: 0;
 }
 
 .hero-title {
-  margin-top: 20px;
-  font-size: clamp(2.1rem, 5.2vw, 3.85rem);
+  margin-top: 22px;
+  font-size: clamp(1.85rem, 6vw, 4.1rem);
   font-weight: 800;
   line-height: 1.08;
   letter-spacing: -0.035em;
   color: var(--text-primary);
+  overflow-wrap: break-word;
+  max-width: 100%;
 }
 
 .hero-title-gradient {
@@ -353,12 +357,13 @@ textarea {
 
 .hero-description {
   margin-top: 22px;
+  margin-inline: auto;
   display: flex;
   flex-direction: column;
   gap: 14px;
-  font-size: clamp(0.95rem, 1.3vw, 1.05rem);
+  font-size: clamp(0.92rem, 1.3vw, 1.06rem);
   color: var(--text-secondary);
-  max-width: 58ch;
+  max-width: 62ch;
 }
 
 .hero-description strong {
@@ -367,29 +372,37 @@ textarea {
 }
 
 .hero-actions {
-  margin-top: 28px;
+  margin-top: 30px;
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 12px;
+  width: 100%;
 }
 
 .hero-metrics {
-  margin-top: 34px;
-  padding-top: 24px;
+  margin-top: 40px;
+  padding-top: 26px;
   border-top: 1px solid var(--border-subtle);
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
+  gap: 18px 20px;
+  width: 100%;
+}
+
+.metric-item {
+  min-width: 0;
 }
 
 .metric-value {
-  font-size: clamp(1.02rem, 1.9vw, 1.3rem);
+  font-size: clamp(1rem, 1.9vw, 1.32rem);
   font-weight: 700;
   letter-spacing: -0.02em;
   background: var(--gradient-text);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  white-space: nowrap;
 }
 
 .metric-label {
@@ -414,11 +427,12 @@ textarea {
 
 .page-title {
   margin-top: 18px;
-  font-size: clamp(1.95rem, 4.4vw, 3.1rem);
+  font-size: clamp(1.75rem, 5vw, 3.1rem);
   font-weight: 800;
   line-height: 1.1;
   letter-spacing: -0.03em;
   color: var(--text-primary);
+  overflow-wrap: break-word;
 }
 
 .page-lead {
@@ -509,106 +523,6 @@ textarea {
   border-color: rgba(16, 185, 129, 0.35);
   color: #6ee7b7;
   background: rgba(16, 185, 129, 0.08);
-}
-
-/* Home Interactive Architecture Flow (RSRoute-style diagram) */
-.flow-diagram {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1.15fr) auto minmax(0, 1.15fr);
-  align-items: center;
-  gap: 10px;
-  padding-block: 10px;
-}
-
-.flow-node {
-  padding: 9px 12px;
-  border-radius: 10px;
-  border: 1px solid var(--border-strong);
-  background: rgba(6, 9, 19, 0.85);
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  color: var(--text-secondary);
-  text-align: center;
-}
-
-.flow-hub {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 10px 14px;
-  border-radius: 12px;
-  background: var(--gradient-brand);
-  color: #ffffff;
-  font-weight: 700;
-  font-size: 0.86rem;
-  box-shadow: 0 8px 24px rgba(124, 92, 255, 0.36);
-}
-
-.flow-arrow {
-  width: 22px;
-  height: 1px;
-  background: linear-gradient(90deg, rgba(124, 92, 255, 0.5), rgba(56, 189, 248, 0.9));
-  position: relative;
-}
-
-.flow-arrow::after {
-  content: "";
-  position: absolute;
-  right: 0;
-  top: -3px;
-  width: 6px;
-  height: 6px;
-  border-top: 1.5px solid var(--accent-cyan);
-  border-right: 1.5px solid var(--accent-cyan);
-  transform: rotate(45deg);
-}
-
-.flow-stack {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-}
-
-.flow-target {
-  padding: 6px 10px;
-  border-radius: 8px;
-  border: 1px solid var(--border-subtle);
-  background: rgba(255, 255, 255, 0.025);
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: var(--text-secondary);
-  text-align: center;
-  cursor: pointer;
-  transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
-}
-
-.flow-target:hover,
-.flow-target.is-active {
-  border-color: var(--border-accent);
-  background: rgba(124, 92, 255, 0.14);
-  color: var(--text-primary);
-}
-
-.flow-detail-box {
-  margin-top: 16px;
-  padding: 13px 15px;
-  border-radius: var(--radius-md);
-  background: rgba(6, 9, 19, 0.72);
-  border: 1px solid var(--border-subtle);
-}
-
-.flow-detail-title {
-  font-size: 0.86rem;
-  font-weight: 700;
-  color: var(--text-primary);
-  margin-bottom: 4px;
-}
-
-.flow-detail-text {
-  font-size: 0.84rem;
-  color: var(--text-secondary);
-  line-height: 1.5;
 }
 
 /* Ecosystem Strip */
@@ -709,9 +623,10 @@ textarea {
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
-  padding: 24px;
+  padding: clamp(18px, 4vw, 24px);
   display: flex;
   flex-direction: column;
+  min-width: 0;
   transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
@@ -771,7 +686,8 @@ textarea {
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
-  padding: 22px;
+  padding: clamp(16px, 4vw, 22px);
+  min-width: 0;
 }
 
 .faq-q {
@@ -921,14 +837,16 @@ textarea {
   background: var(--bg-card);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-lg);
-  padding: clamp(22px, 3vw, 30px);
+  padding: clamp(18px, 4vw, 30px);
   display: flex;
   flex-direction: column;
   gap: 18px;
+  min-width: 0;
 }
 
 .linkedin-header {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 14px;
 }
@@ -1099,7 +1017,6 @@ textarea.form-control {
 
 /* Responsive Breakpoints */
 @media (max-width: 960px) {
-  .hero-grid,
   .contact-grid,
   .two-col-grid {
     grid-template-columns: 1fr;
@@ -1148,63 +1065,99 @@ textarea.form-control {
 }
 
 @media (max-width: 640px) {
-  .flow-diagram {
-    grid-template-columns: 1fr;
-    gap: 8px;
-  }
-
-  .flow-arrow {
-    width: 1px;
-    height: 18px;
-    margin-inline: auto;
-  }
-
-  .flow-arrow::after {
-    right: -2.5px;
-    top: auto;
-    bottom: 0;
-    transform: rotate(135deg);
-  }
-
   .brand-tag {
     display: none;
   }
 
-  .form-actions .btn {
+  .form-actions .btn,
+  .cta-banner .hero-actions .btn {
     width: 100%;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-links {
+    justify-content: center;
+    gap: 12px 16px;
   }
 }
 
+@media (max-width: 480px) {
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .tab-btn {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+}
+
+/* Very small screens (e.g. 240px - 360px) */
 @media (max-width: 360px) {
   .navbar-inner {
-    min-height: 58px;
+    min-height: 56px;
     gap: 8px;
   }
 
   .nav-actions .btn-sm {
-    padding: 7px 12px;
-    font-size: 0.78rem;
+    padding: 7px 11px;
+    font-size: 0.76rem;
   }
 
   .brand-logo-wrap {
-    width: 38px;
-    height: 28px;
+    width: 36px;
+    height: 26px;
   }
 
   .brand-text {
-    font-size: 1rem;
+    font-size: 0.98rem;
   }
 
-  .hero-actions .btn {
-    width: 100%;
-    white-space: normal;
+  .hero-title {
+    font-size: clamp(1.55rem, 9vw, 2.1rem);
+  }
+
+  .page-title {
+    font-size: clamp(1.5rem, 8.5vw, 1.95rem);
   }
 
   .hero-metrics {
     grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .metric-value {
+    white-space: normal;
   }
 
   .btn {
     white-space: normal;
+    padding: 10px 16px;
+    font-size: 0.88rem;
+  }
+
+  .strip-items {
+    gap: 10px 16px;
+  }
+
+  .strip-item {
+    font-size: 0.86rem;
+  }
+}
+
+/* Ultra-tiny screens (<= 300px) */
+@media (max-width: 300px) {
+  .nav-actions .btn-sm {
+    display: none;
+  }
+
+  .status-pill {
+    padding: 5px 10px;
+    font-size: 0.68rem;
   }
 }

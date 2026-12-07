@@ -47,59 +47,6 @@
     });
   }
 
-  function initHomeArchitectureCard() {
-    var targets = document.querySelectorAll("[data-capability]");
-    var detailTitle = document.getElementById("flow-detail-title");
-    var detailText = document.getElementById("flow-detail-text");
-    var routeLabel = document.getElementById("home-window-route");
-
-    if (!targets.length || !detailTitle || !detailText) return;
-
-    var capabilities = {
-      agentic: {
-        route: "rsKind :: /services#agentic-ai",
-        title: "Agentic AI & Intelligent Software",
-        text: "We design intelligent software and AI-powered solutions that combine automation and emerging AI capabilities to solve real-world problems."
-      },
-      opensource: {
-        route: "rsKind :: /services#open-source",
-        title: "Open-Source Ecosystem",
-        text: "We develop and contribute to open-source software, developer tooling, and reusable infrastructure that empower engineers worldwide."
-      },
-      freelancing: {
-        route: "rsKind :: /services#freelancing",
-        title: "Freelancing & Engineering Services",
-        text: "We partner with businesses and individuals to deliver dependable, technology-driven software solutions from concept to production."
-      },
-      automation: {
-        route: "rsKind :: /about",
-        title: "Automation & Software Engineering",
-        text: "Our engineering combines reliable software architecture, workflow automation, and modern AI capabilities for measurable impact."
-      }
-    };
-
-    targets.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var key = btn.getAttribute("data-capability");
-        var info = capabilities[key];
-        if (!info) return;
-
-        targets.forEach(function (el) {
-          el.classList.remove("is-active");
-          el.setAttribute("aria-pressed", "false");
-        });
-
-        btn.classList.add("is-active");
-        btn.setAttribute("aria-pressed", "true");
-        detailTitle.textContent = info.title;
-        detailText.textContent = info.text;
-        if (routeLabel) {
-          routeLabel.textContent = info.route;
-        }
-      });
-    });
-  }
-
   function initServiceTabs() {
     var tabButtons = document.querySelectorAll("[data-service-tab]");
     var tabPanels = document.querySelectorAll("[data-service-panel]");
@@ -200,7 +147,6 @@
   document.addEventListener("DOMContentLoaded", function () {
     initRouting();
     initNavbar();
-    initHomeArchitectureCard();
     initServiceTabs();
     initContactPage();
   });
