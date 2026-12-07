@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>rsKind — Engineering the Agentic Era</title>
+  <meta
+    name="description"
+    content="rsKind is an Open-Source, Freelancing, and Software Development company focused on building impactful software solutions and advancing technology in the era of Agentic AI."
+  />
+  <link rel="icon" type="image/png" href="rskind_no_background.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home" data-base="./">
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand" data-route="home" aria-label="rsKind Home">
+        <span class="brand-logo-wrap">
+          <img src="rskind_no_background.png" alt="rsKind Logo" class="brand-logo" />
+        </span>
+        <span class="brand-text">
+          rsKind
+          <span class="brand-tag">Agentic Era</span>
+        </span>
+      </a>
+
+      <nav id="nav-links" class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link" data-route="home">Home</a>
+        <a href="about/index.html" class="nav-link" data-route="about">About</a>
+        <a href="services/index.html" class="nav-link" data-route="services">Services</a>
+        <a href="contact/index.html" class="nav-link" data-route="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact/index.html" class="btn btn-primary btn-sm" data-route="contact">
+          Contact Us &rarr;
+        </a>
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open-Source &middot; Freelancing &middot; Agentic AI</span>
+          </div>
+
+          <h1 class="hero-title">
+            Engineering the
+            <span class="hero-title-gradient">Agentic Era.</span>
+          </h1>
+
+          <div class="hero-description">
+            <p>
+              <strong>rsKind</strong> is an Open-Source, Freelancing, and Software Development company
+              focused on building impactful software solutions and advancing technology in the era of
+              Agentic AI.
+            </p>
+            <p>
+              We develop intelligent software, contribute to the open-source ecosystem, build
+              AI-powered solutions, and deliver technology-driven services to businesses and
+              individuals.
+            </p>
+          </div>
+
+          <div class="hero-actions">
+            <a href="contact/index.html" class="btn btn-primary" data-route="contact">
+              Start a Conversation &rarr;
+            </a>
+            <a href="services/index.html" class="btn btn-secondary" data-route="services">
+              Explore Services
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-value">Agentic AI</div>
+              <div class="metric-label">Core Era</div>
+            </div>
+            <div>
+              <div class="metric-value">Open-Source</div>
+              <div class="metric-label">Ecosystem</div>
+            </div>
+            <div>
+              <div class="metric-value">Freelancing</div>
+              <div class="metric-label">Tech Services</div>
+            </div>
+            <div>
+              <div class="metric-value">Software</div>
+              <div class="metric-label">Real-World Impact</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Architecture / Capability Window -->
+        <div class="window-card">
+          <div class="window-header">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div id="home-window-route" class="window-route">rsKind :: /services#agentic-ai</div>
+          </div>
+
+          <div class="window-body">
+            <div class="flow-diagram" aria-label="rsKind Capabilities Flow">
+              <div class="flow-node">your idea</div>
+              <div class="flow-arrow" aria-hidden="true"></div>
+              <div class="flow-hub">rsKind</div>
+              <div class="flow-arrow" aria-hidden="true"></div>
+              <div class="flow-stack">
+                <button type="button" class="flow-target is-active" data-capability="agentic" aria-pressed="true">
+                  agentic-ai
+                </button>
+                <button type="button" class="flow-target" data-capability="opensource" aria-pressed="false">
+                  open-source
+                </button>
+                <button type="button" class="flow-target" data-capability="freelancing" aria-pressed="false">
+                  freelancing
+                </button>
+                <button type="button" class="flow-target" data-capability="automation" aria-pressed="false">
+                  automation
+                </button>
+              </div>
+            </div>
+
+            <div class="flow-detail-box">
+              <div id="flow-detail-title" class="flow-detail-title">Agentic AI &amp; Intelligent Software</div>
+              <p id="flow-detail-text" class="flow-detail-text">
+                We design intelligent software and AI-powered solutions that combine automation and emerging AI capabilities to solve real-world problems.
+              </p>
+            </div>
+
+            <div class="window-chips">
+              <span class="chip chip-ok">&bull; Active Studio</span>
+              <span class="chip">Businesses &amp; Individuals</span>
+              <span class="chip">AI + Engineering</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ecosystem Strip -->
+    <section class="ecosystem-strip" aria-label="Core Capabilities">
+      <div class="container">
+        <div class="strip-label">Engineering Across</div>
+        <div class="strip-items">
+          <span class="strip-item">Agentic AI <span class="strip-badge">active</span></span>
+          <span class="strip-item">Open-Source</span>
+          <span class="strip-item">Intelligent Software</span>
+          <span class="strip-item">Automation</span>
+          <span class="strip-item">Freelancing &amp; Services</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Focus Areas Overview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">What We Do</div>
+          <h2 class="section-title">Software engineering built for the Agentic Era</h2>
+          <p class="section-subtitle">
+            Combining reliable engineering fundamentals, automation, and emerging AI capabilities to
+            create real-world impact.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 class="feature-title">Open-Source Ecosystem</h3>
+            <p class="feature-text">
+              We build and contribute to open-source software, developer tooling, and reusable
+              infrastructure that empower engineers worldwide.
+            </p>
+            <a href="services/index.html#open-source" class="feature-link" data-route="services">
+              View Open-Source Focus &rarr;
+            </a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Agentic AI &amp; Automation</h3>
+            <p class="feature-text">
+              We design intelligent software and AI-powered solutions that automate workflows and
+              solve complex real-world problems.
+            </p>
+            <a href="services/index.html#agentic-ai" class="feature-link" data-route="services">
+              Explore AI Solutions &rarr;
+            </a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Freelancing &amp; Engineering Services</h3>
+            <p class="feature-text">
+              We partner with businesses and individuals to deliver dependable, technology-driven
+              software products from idea to production.
+            </p>
+            <a href="contact/index.html" class="feature-link" data-route="contact">
+              Message Us on LinkedIn &rarr;
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section section-tight-top">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-banner-copy">
+            <h2 class="cta-banner-title">Ready to build in the Agentic Era?</h2>
+            <p class="cta-banner-text">
+              Learn more about our engineering approach or connect directly with rsKind on LinkedIn
+              to discuss software development, AI automation, or open-source collaboration.
+            </p>
+          </div>
+          <div class="hero-actions" style="margin-top: 0;">
+            <a href="about/index.html" class="btn btn-secondary" data-route="about">
+              About rsKind
+            </a>
+            <a href="contact/index.html" class="btn btn-primary" data-route="contact">
+              Contact rsKind &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-logo-wrap brand-logo-wrap-sm">
+          <img src="rskind_no_background.png" alt="rsKind" class="brand-logo" />
+        </span>
+        <span>rsKind &middot; Engineering the Agentic Era</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="index.html" class="footer-link" data-route="home">Home</a>
+        <a href="about/index.html" class="footer-link" data-route="about">About</a>
+        <a href="services/index.html" class="footer-link" data-route="services">Services</a>
+        <a href="contact/index.html" class="footer-link" data-route="contact">Contact</a>
+        <a
+          href="https://www.linkedin.com/company/rskind/"
+          class="footer-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

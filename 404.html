@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found — rsKind</title>
+  <link rel="icon" type="image/png" href="/rskind_no_background.png" />
+  <script>
+    (function () {
+      var known = ["about", "services", "contact"];
+      var path = (window.location.pathname || "").replace(/\/+$/, "");
+      var parts = path.split("/").filter(Boolean);
+      if (parts.length > 0) {
+        var last = decodeURIComponent(parts[parts.length - 1]).toLowerCase();
+        if (known.indexOf(last) !== -1 && parts[parts.length - 1] !== last) {
+          parts[parts.length - 1] = last;
+          window.location.replace("/" + parts.join("/") + "/");
+          return;
+        }
+      }
+    })();
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: #060913;
+      color: #f8fafc;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .card {
+      width: 100%;
+      max-width: 480px;
+      background: #0d1324;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #fda4af;
+      background: rgba(244, 63, 94, 0.12);
+      border: 1px solid rgba(244, 63, 94, 0.35);
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 0.94rem;
+      color: #94a3b8;
+      line-height: 1.55;
+      margin-bottom: 22px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 9999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: #ffffff;
+      background: linear-gradient(135deg, #7c5cff 0%, #3b82f6 52%, #38bdf8 100%);
+    }
+    a.btn-sec {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">404 &middot; Not Found</div>
+    <h1>Page Not Found</h1>
+    <p>
+      The requested rsKind endpoint does not exist. Return to the home page or reach out directly
+      via our contact page.
+    </p>
+    <div class="actions">
+      <a href="/" class="btn">&larr; Back to Home</a>
+      <a href="/contact/" class="btn btn-sec">Contact Us</a>
+    </div>
+  </main>
+</body>
+</html>
