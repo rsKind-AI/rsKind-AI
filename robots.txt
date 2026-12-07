@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rskind.22web.org/sitemap.xml
