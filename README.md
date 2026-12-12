@@ -12,15 +12,47 @@ We develop intelligent software, contribute to the open-source ecosystem, build 
 
 ## Focus Areas
 
-- **Open-Source Ecosystem**: Building and contributing to open-source software, developer tooling, and reusable infrastructure.
 - **Agentic AI & Automation**: Designing intelligent software and AI-powered solutions that automate workflows and solve real-world problems.
+- **Generative AI & RAG Applications**: Building practical LLM interfaces and Retrieval-Augmented Generation pipelines grounded in structured knowledge.
+- **Machine Learning**: Developing data-driven models, evaluation workflows, and predictive intelligence.
+- **Web Development**: Crafting fast, responsive, modern web applications from interface to deployment.
+- **Open-Source Ecosystem**: Building and contributing to open-source software, developer tooling, and reusable infrastructure.
 - **Freelancing & Engineering Services**: Delivering technology-driven software products from concept to production for businesses and individuals.
 
 ---
 
-## Contact
+## Website Structure
 
-Connect and message rsKind directly via LinkedIn: [https://www.linkedin.com/company/rskind/](https://www.linkedin.com/company/rskind/)
+Built strictly with static HTML, CSS, and JavaScript (no backend server or build step required):
+
+```text
+.
+├── index.html                  # Landing endpoint (/)
+├── about/
+│   └── index.html              # Company profile and approach (/about)
+├── services/
+│   └── index.html              # Focus areas and capabilities (/services)
+├── contact/
+│   └── index.html              # LinkedIn inquiry flow (/contact)
+├── team/
+│   └── index.html              # Core team profiles (/team)
+├── 404.html                    # Static fallback and case-insensitive redirection
+├── robots.txt                  # Search crawler instructions
+├── sitemap.xml                 # XML sitemap for static endpoints
+├── styles.css                  # Shared dark-mode and responsive stylesheet
+├── app.js                      # Routing, navigation, tabs, and LinkedIn contact flow
+├── rskind_no_background.png    # Transparent rsKind logo
+├── LICENSE                     # GPL-3.0-only license and brand asset reservation
+├── README.md                   # Project documentation
+└── .gitignore                  # Git ignore rules
+```
+
+---
+
+## Links
+
+- **LinkedIn**: [https://www.linkedin.com/company/rskind/](https://www.linkedin.com/company/rskind/)
+- **GitHub**: [https://github.com/rsKind-AI](https://github.com/rsKind-AI)
 
 ---
 
