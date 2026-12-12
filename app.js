@@ -2,6 +2,7 @@
   "use strict";
 
   var LINKEDIN_URL = "https://www.linkedin.com/company/rskind/";
+  var CONTACT_EMAIL = "rskind.officials@gmail.com";
   var isFileProtocol = window.location.protocol === "file:";
 
   function initRouting() {
@@ -93,7 +94,7 @@
   }
 
   function initContactPage() {
-    var form = document.getElementById("linkedin-contact-form");
+    var form = document.getElementById("mail-contact-form");
     if (!form) return;
 
     var nameInput = document.getElementById("contact-name");
@@ -101,6 +102,7 @@
     var topicInput = document.getElementById("contact-topic");
     var messageInput = document.getElementById("contact-message");
     var statusBox = document.getElementById("contact-status");
+    var linkedinBtn = document.getElementById("linkedin-fallback-btn");
 
     function showStatus(msg, type) {
       if (!statusBox) return;
@@ -108,19 +110,11 @@
       statusBox.className = "form-status is-visible " + (type === "error" ? "is-error" : "is-success");
     }
 
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-
+    function buildPayload() {
       var name = nameInput ? nameInput.value.trim() : "";
       var org = orgInput ? orgInput.value.trim() : "";
       var topic = topicInput ? topicInput.value.trim() : "General Inquiry";
       var message = messageInput ? messageInput.value.trim() : "";
-
-      if (!message) {
-        showStatus("Please write a brief message (or click 'Open LinkedIn Directly' below).", "error");
-        if (messageInput) messageInput.focus();
-        return;
-      }
 
       var lines = [];
       lines.push("Topic: " + topic);
@@ -129,19 +123,65 @@
       lines.push("");
       lines.push(message);
 
-      var composed = lines.join("\n");
+      return {
+        name: name,
+        topic: topic,
+        message: message,
+        composed: lines.join("\n")
+      };
+    }
 
-      copyText(composed).then(function (copied) {
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var payload = buildPayload();
+
+      if (!payload.message) {
+        showStatus("Please write a brief message before sending mail.", "error");
+        if (messageInput) messageInput.focus();
+        return;
+      }
+
+      var subject = "[rsKind] " + payload.topic + (payload.name ? " - " + payload.name : "");
+      var mailtoUrl =
+        "mailto:" +
+        CONTACT_EMAIL +
+        "?subject=" +
+        encodeURIComponent(subject) +
+        "&body=" +
+        encodeURIComponent(payload.composed);
+
+      copyText(payload.composed).then(function (copied) {
         var note = copied !== false
-          ? "Your message has been copied to your clipboard. Moving you to rsKind on LinkedIn..."
-          : "Moving you to rsKind on LinkedIn to send your message...";
+          ? "Opening your mail app for " + CONTACT_EMAIL + " (message also copied to clipboard)..."
+          : "Opening your mail app for " + CONTACT_EMAIL + "...";
         showStatus(note, "success");
 
         setTimeout(function () {
-          window.location.assign(LINKEDIN_URL);
-        }, 700);
+          window.location.href = mailtoUrl;
+        }, 450);
       });
     });
+
+    if (linkedinBtn) {
+      linkedinBtn.addEventListener("click", function () {
+        var payload = buildPayload();
+        if (!payload.message) {
+          window.open(LINKEDIN_URL, "_blank", "noopener,noreferrer");
+          return;
+        }
+
+        copyText(payload.composed).then(function (copied) {
+          var note = copied !== false
+            ? "Your message has been copied to your clipboard. Moving you to rsKind on LinkedIn..."
+            : "Moving you to rsKind on LinkedIn to send your message...";
+          showStatus(note, "success");
+
+          setTimeout(function () {
+            window.location.assign(LINKEDIN_URL);
+          }, 700);
+        });
+      });
+    }
   }
 
   document.addEventListener("DOMContentLoaded", function () {
