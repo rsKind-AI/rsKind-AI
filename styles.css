@@ -289,6 +289,42 @@ textarea {
   transform: translateY(-1px);
 }
 
+.btn-whatsapp {
+  background: linear-gradient(135deg, #14532d 0%, #16a34a 62%, #ca8a04 100%);
+  color: #ffffff;
+  border: 1px solid rgba(250, 204, 21, 0.72);
+  box-shadow: 0 8px 24px rgba(22, 163, 74, 0.32), 0 0 18px rgba(250, 204, 21, 0.16);
+}
+
+.btn-whatsapp svg {
+  color: #fde047;
+  flex-shrink: 0;
+}
+
+.btn-whatsapp:hover {
+  box-shadow: 0 12px 30px rgba(22, 163, 74, 0.44), 0 0 24px rgba(250, 204, 21, 0.3);
+  border-color: #fde047;
+  transform: translateY(-1px);
+}
+
+.btn-discord {
+  background: linear-gradient(135deg, #b45309 0%, #2563eb 55%, #4f46e5 100%);
+  color: #ffffff;
+  border: 1px solid rgba(250, 204, 21, 0.72);
+  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.34), 0 0 18px rgba(250, 204, 21, 0.16);
+}
+
+.btn-discord svg {
+  color: #fde047;
+  flex-shrink: 0;
+}
+
+.btn-discord:hover {
+  box-shadow: 0 12px 30px rgba(59, 130, 246, 0.46), 0 0 24px rgba(250, 204, 21, 0.3);
+  border-color: #fde047;
+  transform: translateY(-1px);
+}
+
 .btn-sm {
   padding: 8px 16px;
   font-size: 0.85rem;
@@ -978,7 +1014,32 @@ textarea {
   color: var(--text-secondary);
 }
 
-/* Contact Page & LinkedIn Flow */
+/* Contact Page & Community / Mail Flow */
+.community-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.community-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.community-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
+}
+
 .contact-grid {
   display: grid;
   grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
@@ -1252,7 +1313,8 @@ textarea.form-control {
 }
 
 @media (max-width: 480px) {
-  .hero-actions .btn {
+  .hero-actions .btn,
+  .community-actions .btn {
     width: 100%;
   }
 
