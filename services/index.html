@@ -6,7 +6,7 @@
   <title>rsKind Services — Agentic AI, Open-Source &amp; Software Development</title>
   <meta
     name="description"
-    content="Explore rsKind services and focus areas: Agentic AI & Automation, Open-Source Ecosystem, and Freelancing & Software Development for businesses and individuals."
+    content="Explore rsKind services and focus areas: Agentic AI, Generative AI, RAG Applications, Machine Learning, Web Development, Open-Source Ecosystem, and Freelancing."
   />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="theme-color" content="#060913" />
@@ -38,7 +38,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../styles.css?v=20261213" />
 
   <script type="application/ld+json">
   {
@@ -114,6 +114,7 @@
         <a href="../about/index.html" class="nav-link" data-route="about">About</a>
         <a href="../services/index.html" class="nav-link" data-route="services">Services</a>
         <a href="../contact/index.html" class="nav-link" data-route="contact">Contact</a>
+        <a href="../team/index.html" class="nav-link" data-route="team">Team</a>
       </nav>
 
       <div class="nav-actions">
@@ -139,7 +140,7 @@
 
   <main>
     <!-- Page Hero -->
-    <section class="page-hero">
+    <section class="page-hero page-hero--centered">
       <div class="container page-hero-inner">
         <div class="status-pill">
           <span class="status-dot" aria-hidden="true"></span>
@@ -152,8 +153,9 @@
         </h1>
 
         <p class="page-lead">
-          From open-source developer tooling to AI-powered automation and end-to-end freelancing
-          engagements, rsKind builds dependable software for businesses and individuals.
+          From Agentic AI, Generative AI, RAG Applications, and Machine Learning to Web Development,
+          open-source tooling, and freelancing, rsKind builds dependable software for businesses and
+          individuals.
         </p>
       </div>
     </section>
@@ -170,19 +172,22 @@
           <button type="button" class="tab-btn is-active" data-service-tab="all" role="tab" aria-selected="true">
             All Capabilities
           </button>
-          <button type="button" class="tab-btn" data-service-tab="agentic" role="tab" aria-selected="false">
-            Agentic AI &amp; Automation
+          <button type="button" class="tab-btn" data-service-tab="ai" role="tab" aria-selected="false">
+            AI, ML &amp; RAG
+          </button>
+          <button type="button" class="tab-btn" data-service-tab="web" role="tab" aria-selected="false">
+            Web Development
           </button>
           <button type="button" class="tab-btn" data-service-tab="opensource" role="tab" aria-selected="false">
-            Open-Source Ecosystem
+            Open-Source
           </button>
           <button type="button" class="tab-btn" data-service-tab="freelancing" role="tab" aria-selected="false">
-            Freelancing &amp; Software Dev
+            Freelancing
           </button>
         </div>
 
         <div class="cards-grid">
-          <article id="agentic-ai" class="feature-card" data-service-panel="agentic">
+          <article id="agentic-ai" class="feature-card" data-service-panel="ai">
             <div class="feature-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
@@ -196,12 +201,107 @@
               solve complex real-world problems.
             </p>
             <ul class="pillar-list">
-              <li><span class="pillar-bullet">&gt;</span><span>Intelligent software systems &amp; AI workflows</span></li>
+              <li><span class="pillar-bullet">&gt;</span><span>Autonomous tool-using AI agents &amp; workflows</span></li>
               <li><span class="pillar-bullet">&gt;</span><span>Practical automation for real-world tasks</span></li>
               <li><span class="pillar-bullet">&gt;</span><span>Integration of emerging AI capabilities</span></li>
             </ul>
             <a href="../contact/index.html" class="feature-link" data-route="contact">
               Discuss an AI Solution &rarr;
+            </a>
+          </article>
+
+          <article id="generative-ai" class="feature-card" data-service-panel="ai">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Generative AI</h3>
+            <p class="feature-text">
+              We build practical generative AI applications, custom copilots, and LLM-driven
+              products engineered for production use.
+            </p>
+            <ul class="pillar-list">
+              <li><span class="pillar-bullet">&gt;</span><span>LLM integrations &amp; structured AI pipelines</span></li>
+              <li><span class="pillar-bullet">&gt;</span><span>Domain-specific assistants &amp; content tools</span></li>
+              <li><span class="pillar-bullet">&gt;</span><span>Prompt engineering &amp; reliability guardrails</span></li>
+            </ul>
+            <a href="../contact/index.html" class="feature-link" data-route="contact">
+              Build with Generative AI &rarr;
+            </a>
+          </article>
+
+          <article id="rag-applications" class="feature-card" data-service-panel="ai">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">RAG Applications</h3>
+            <p class="feature-text">
+              We architect Retrieval-Augmented Generation systems that connect LLMs directly to
+              documents, databases, and private knowledge.
+            </p>
+            <ul class="pillar-list">
+              <li><span class="pillar-bullet">&gt;</span><span>Document ingestion, chunking &amp; vector search</span></li>
+              <li><span class="pillar-bullet">&gt;</span><span>Grounded, citation-backed AI responses</span></li>
+              <li><span class="pillar-bullet">&gt;</span><span>Hybrid retrieval &amp; evaluation pipelines</span></li>
+            </ul>
+            <a href="../contact/index.html" class="feature-link" data-route="contact">
+              Build a RAG System &rarr;
+            </a>
+          </article>
+
+          <article id="machine-learning" class="feature-card" data-service-panel="ai">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="2"></circle>
+                <circle cx="18" cy="6" r="2"></circle>
+                <circle cx="6" cy="18" r="2"></circle>
+                <circle cx="18" cy="18" r="2"></circle>
+                <line x1="8" y1="6" x2="16" y2="6"></line>
+                <line x1="6" y1="8" x2="6" y2="16"></line>
+                <line x1="18" y1="8" x2="18" y2="16"></line>
+                <line x1="8" y1="18" x2="16" y2="18"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">Machine Learning</h3>
+            <p class="feature-text">
+              We develop data-driven machine learning models, feature pipelines, and predictive
+              intelligence tailored to real-world datasets.
+            </p>
+            <ul class="pillar-list">
+              <li><span class="pillar-bullet">&gt;</span><span>Model training, fine-tuning &amp; validation</span></li>
+              <li><span class="pillar-bullet">&gt;</span><span>Predictive analytics &amp; classification systems</span></li>
+              <li><span class="pillar-bullet">&gt;</span><span>Production inference &amp; API integration</span></li>
+            </ul>
+            <a href="../contact/index.html" class="feature-link" data-route="contact">
+              Discuss an ML Project &rarr;
+            </a>
+          </article>
+
+          <article id="web-development" class="feature-card" data-service-panel="web">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">Web Development</h3>
+            <p class="feature-text">
+              We build fast, responsive, modern websites and full-stack web applications engineered
+              cleanly from interface to deployment.
+            </p>
+            <ul class="pillar-list">
+              <li><span class="pillar-bullet">&gt;</span><span>Responsive UI/UX across all screen sizes</span></li>
+              <li><span class="pillar-bullet">&gt;</span><span>Frontend, backend &amp; AI-integrated web apps</span></li>
+              <li><span class="pillar-bullet">&gt;</span><span>Performance, SEO &amp; clean architecture</span></li>
+            </ul>
+            <a href="../contact/index.html" class="feature-link" data-route="contact">
+              Start a Web Project &rarr;
             </a>
           </article>
 
@@ -220,10 +320,10 @@
             <ul class="pillar-list">
               <li><span class="pillar-bullet">&gt;</span><span>Open-source software &amp; developer utilities</span></li>
               <li><span class="pillar-bullet">&gt;</span><span>Reusable engineering infrastructure</span></li>
-              <li><span class="pillar-bullet">&gt;</span><span>Community-driven software craftsmanship</span></li>
+              <li><span class="pillar-bullet">&gt;</span><span>Public repositories on GitHub (rsKind-AI)</span></li>
             </ul>
-            <a href="../contact/index.html" class="feature-link" data-route="contact">
-              Collaborate via LinkedIn &rarr;
+            <a href="https://github.com/rsKind-AI" class="feature-link" target="_blank" rel="noopener noreferrer">
+              Visit rsKind-AI on GitHub &rarr;
             </a>
           </article>
 
@@ -293,6 +393,15 @@
         <a href="../about/index.html" class="footer-link" data-route="about">About</a>
         <a href="../services/index.html" class="footer-link" data-route="services">Services</a>
         <a href="../contact/index.html" class="footer-link" data-route="contact">Contact</a>
+        <a href="../team/index.html" class="footer-link" data-route="team">Team</a>
+        <a
+          href="https://github.com/rsKind-AI"
+          class="footer-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
         <a
           href="https://www.linkedin.com/company/rskind/"
           class="footer-link"
@@ -305,6 +414,6 @@
     </div>
   </footer>
 
-  <script src="../app.js"></script>
+  <script src="../app.js?v=20261213"></script>
 </body>
 </html>

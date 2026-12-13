@@ -38,7 +38,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../styles.css?v=20261213" />
 
   <script type="application/ld+json">
   {
@@ -93,6 +93,7 @@
         <a href="../about/index.html" class="nav-link" data-route="about">About</a>
         <a href="../services/index.html" class="nav-link" data-route="services">Services</a>
         <a href="../contact/index.html" class="nav-link" data-route="contact">Contact</a>
+        <a href="../team/index.html" class="nav-link" data-route="team">Team</a>
       </nav>
 
       <div class="nav-actions">
@@ -118,7 +119,7 @@
 
   <main>
     <!-- Page Hero -->
-    <section class="page-hero">
+    <section class="page-hero page-hero--centered">
       <div class="container page-hero-inner">
         <div class="status-pill">
           <span class="status-dot" aria-hidden="true"></span>
@@ -140,8 +141,8 @@
 
     <!-- Mission & Company Profile -->
     <section class="section">
-      <div class="container two-col-grid">
-        <div>
+      <div class="container">
+        <div class="about-centered">
           <div class="section-kicker">Who We Are</div>
           <h2 class="section-title">Software engineering meets Agentic AI</h2>
           <div class="hero-description" style="margin-top: 16px;">
@@ -160,47 +161,12 @@
             <a href="../services/index.html" class="btn btn-primary" data-route="services">
               Explore Our Services &rarr;
             </a>
-            <a href="../contact/index.html" class="btn btn-secondary" data-route="contact">
-              Message Us on LinkedIn
+            <a href="../team/index.html" class="btn btn-secondary" data-route="team">
+              Meet the Team
             </a>
-          </div>
-        </div>
-
-        <div class="window-card">
-          <div class="window-header">
-            <div class="window-dots" aria-hidden="true">
-              <span class="dot dot-red"></span>
-              <span class="dot dot-yellow"></span>
-              <span class="dot dot-green"></span>
-            </div>
-            <div class="window-route">rskind.profile.json</div>
-          </div>
-
-          <div class="window-body">
-            <div class="spec-list">
-              <div class="spec-row">
-                <div class="spec-key">Company</div>
-                <div class="spec-val">rsKind &mdash; Engineering the Agentic Era</div>
-              </div>
-              <div class="spec-row">
-                <div class="spec-key">Disciplines</div>
-                <div class="spec-val">Open-Source, Freelancing, and Software Development</div>
-              </div>
-              <div class="spec-row">
-                <div class="spec-key">Who We Serve</div>
-                <div class="spec-val">Businesses and Individuals seeking technology-driven services</div>
-              </div>
-              <div class="spec-row">
-                <div class="spec-key">Core Focus</div>
-                <div class="spec-val">Software Engineering + Automation + Emerging Agentic AI</div>
-              </div>
-            </div>
-
-            <div class="window-chips">
-              <span class="chip chip-ok">&bull; Open-Source</span>
-              <span class="chip">Intelligent Software</span>
-              <span class="chip">Real-World Impact</span>
-            </div>
+            <a href="https://github.com/rsKind-AI" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+              GitHub
+            </a>
           </div>
         </div>
       </div>
@@ -264,6 +230,15 @@
         <a href="../about/index.html" class="footer-link" data-route="about">About</a>
         <a href="../services/index.html" class="footer-link" data-route="services">Services</a>
         <a href="../contact/index.html" class="footer-link" data-route="contact">Contact</a>
+        <a href="../team/index.html" class="footer-link" data-route="team">Team</a>
+        <a
+          href="https://github.com/rsKind-AI"
+          class="footer-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
         <a
           href="https://www.linkedin.com/company/rskind/"
           class="footer-link"
@@ -276,6 +251,6 @@
     </div>
   </footer>
 
-  <script src="../app.js"></script>
+  <script src="../app.js?v=20261213"></script>
 </body>
 </html>
