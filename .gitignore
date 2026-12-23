@@ -21,3 +21,6 @@ desktop.ini
 .env.*
 .cache/
 tmp/
+
+# Deployment archives
+*.zip

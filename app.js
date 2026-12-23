@@ -71,6 +71,29 @@
     });
   }
 
+  function initCodeTabs() {
+    var tabs = document.querySelectorAll("[data-code-tab]");
+    var panels = document.querySelectorAll("[data-code-panel]");
+    if (!tabs.length || !panels.length) return;
+
+    tabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        var target = tab.getAttribute("data-code-tab");
+
+        tabs.forEach(function (t) {
+          var active = t === tab;
+          t.classList.toggle("is-active", active);
+          t.setAttribute("aria-selected", String(active));
+        });
+
+        panels.forEach(function (panel) {
+          var show = panel.getAttribute("data-code-panel") === target;
+          panel.hidden = !show;
+        });
+      });
+    });
+  }
+
   function copyText(text) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
       return navigator.clipboard.writeText(text).catch(function () {
@@ -188,6 +211,7 @@
     initRouting();
     initNavbar();
     initServiceTabs();
+    initCodeTabs();
     initContactPage();
   });
 })();

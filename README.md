@@ -10,6 +10,12 @@ We develop intelligent software, contribute to the open-source ecosystem, build 
 
 ---
 
+## Products
+
+- **RSRoute** ([rsroute.freedev.app](https://rsroute.freedev.app/)): A self-hostable FastAPI service that puts one consistent REST API in front of Gemini, Mistral, Groq, OpenRouter, and OpenAI (`server v1.1.0 · client v0.1.3`, BSD-3-Clause).
+
+---
+
 ## Focus Areas
 
 - **Agentic AI & Automation**: Designing intelligent software and AI-powered solutions that automate workflows and solve real-world problems.
@@ -32,17 +38,20 @@ Built strictly with static HTML, CSS, and JavaScript (no backend server or build
 │   └── index.html              # Company profile and approach (/about)
 ├── services/
 │   └── index.html              # Focus areas and capabilities (/services)
+├── products/
+│   └── index.html              # Products showcase including RSRoute (/products)
 ├── contact/
-│   └── index.html              # LinkedIn inquiry flow (/contact)
+│   └── index.html              # Community, email, and LinkedIn contact (/contact)
 ├── team/
 │   └── index.html              # Core team profiles (/team)
 ├── 404.html                    # Static fallback and case-insensitive redirection
 ├── robots.txt                  # Search crawler instructions
 ├── sitemap.xml                 # XML sitemap for static endpoints
 ├── styles.css                  # Shared dark-mode and responsive stylesheet
-├── app.js                      # Routing, navigation, tabs, and LinkedIn contact flow
+├── app.js                      # Routing, navigation, tabs, and contact/code handlers
 ├── rskind_no_background.png    # Transparent rsKind logo
-├── LICENSE                     # GPL-3.0-only license and brand asset reservation
+├── rsroute_logo.svg            # RSRoute product logo
+├── LICENSE                     # GPL-3.0-only license and brand/team asset reservation
 ├── README.md                   # Project documentation
 └── .gitignore                  # Git ignore rules
 ```
@@ -51,11 +60,14 @@ Built strictly with static HTML, CSS, and JavaScript (no backend server or build
 
 ## Links
 
-- **LinkedIn**: [https://www.linkedin.com/company/rskind/](https://www.linkedin.com/company/rskind/)
+- **Website**: [https://rskind.22web.org/](https://rskind.22web.org/)
+- **RSRoute**: [https://rsroute.freedev.app/](https://rsroute.freedev.app/)
 - **GitHub**: [https://github.com/rsKind-AI](https://github.com/rsKind-AI)
+- **LinkedIn**: [https://www.linkedin.com/company/rskind/](https://www.linkedin.com/company/rskind/)
+- **Email**: `rskind.officials@gmail.com`
 
 ---
 
 ## License
 
-This website's source code is licensed under the **GNU General Public License v3.0 (GPL-3.0-only)**. The rsKind name and logo assets remain the exclusive property of rsKind and are reserved. See [LICENSE](LICENSE) for full terms.
+This website's source code is licensed under the **GNU General Public License v3.0 (GPL-3.0-only)**. The rsKind name, logo assets, and team images remain strictly reserved. See [LICENSE](LICENSE) for full terms.

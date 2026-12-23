@@ -9,7 +9,7 @@
     content="Meet the rsKind team: Rustam Singh (Founder | AI Engineer), Aleesha Nadeem (Co Founder | ML Engineer), Gaurav Kumar (Manager | Web Developer), and Mohid Ali (ML Developer)."
   />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-  <meta name="theme-color" content="#060913" />
+  <meta name="theme-color" content="#0b0c0e" />
   <link rel="canonical" href="https://rskind.22web.org/team/" />
 
   <meta property="og:type" content="website" />
@@ -38,7 +38,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="../styles.css?v=20261213" />
+  <link rel="stylesheet" href="../styles.css?v=20261224" />
 
   <script type="application/ld+json">
   {
@@ -75,30 +75,27 @@
   </script>
 </head>
 <body data-page="team" data-base="../">
-  <!-- Navigation -->
   <header class="navbar">
     <div class="container navbar-inner">
       <a href="../index.html" class="brand" data-route="home" aria-label="rsKind Home">
         <span class="brand-logo-wrap">
           <img src="../rskind_no_background.png" alt="rsKind Logo" class="brand-logo" />
         </span>
-        <span class="brand-text">
-          rsKind
-          <span class="brand-tag">Agentic Era</span>
-        </span>
+        <span class="brand-text">rsKind</span>
       </a>
 
       <nav id="nav-links" class="nav-links" aria-label="Primary Navigation">
         <a href="../index.html" class="nav-link" data-route="home">Home</a>
         <a href="../about/index.html" class="nav-link" data-route="about">About</a>
         <a href="../services/index.html" class="nav-link" data-route="services">Services</a>
+        <a href="../products/index.html" class="nav-link" data-route="products">Products</a>
         <a href="../contact/index.html" class="nav-link" data-route="contact">Contact</a>
         <a href="../team/index.html" class="nav-link" data-route="team">Team</a>
       </nav>
 
       <div class="nav-actions">
         <a href="../contact/index.html" class="btn btn-primary btn-sm" data-route="contact">
-          Contact Us &rarr;
+          Contact &rarr;
         </a>
         <button
           id="nav-toggle"
@@ -119,16 +116,13 @@
 
   <main>
     <!-- Page Hero -->
-    <section class="page-hero page-hero--centered">
+    <section class="page-hero">
       <div class="container page-hero-inner">
-        <div class="status-pill">
-          <span class="status-dot" aria-hidden="true"></span>
-          <span>Endpoint &middot; <span class="endpoint-badge">/team</span></span>
-        </div>
+        <div class="mono-kicker">/team</div>
 
         <h1 class="page-title">
           The Builders Behind
-          <span class="hero-title-gradient">rsKind.</span>
+          <span class="hero-title-break">rsKind.</span>
         </h1>
 
         <p class="page-lead">
@@ -138,7 +132,7 @@
       </div>
     </section>
 
-    <!-- Team Cards -->
+    <!-- Team Grid (Box-free) -->
     <section class="section">
       <div class="container">
         <div class="section-header">
@@ -147,8 +141,7 @@
         </div>
 
         <div class="team-grid">
-          <!-- Rustam Singh -->
-          <article class="team-card">
+          <article class="team-member">
             <div class="team-avatar-wrap">
               <img
                 src="../rustam_singh.png"
@@ -160,16 +153,15 @@
             <p class="team-role">Founder | AI Engineer</p>
             <a
               href="https://www.linkedin.com/in/itzrustam"
-              class="btn btn-linkedin btn-sm team-linkedin-btn"
+              class="btn btn-linkedin btn-sm"
               target="_blank"
               rel="noopener noreferrer"
             >
-              LinkedIn Profile &rarr;
+              LinkedIn &rarr;
             </a>
           </article>
 
-          <!-- Aleesha Nadeem -->
-          <article class="team-card">
+          <article class="team-member">
             <div class="team-avatar-wrap">
               <img
                 src="../aleesha.jpg"
@@ -181,16 +173,15 @@
             <p class="team-role">Co Founder | ML Engineer</p>
             <a
               href="https://www.linkedin.com/in/aleesha-nadeem/"
-              class="btn btn-linkedin btn-sm team-linkedin-btn"
+              class="btn btn-linkedin btn-sm"
               target="_blank"
               rel="noopener noreferrer"
             >
-              LinkedIn Profile &rarr;
+              LinkedIn &rarr;
             </a>
           </article>
 
-          <!-- Gaurav Kumar -->
-          <article class="team-card">
+          <article class="team-member">
             <div class="team-avatar-wrap">
               <img
                 src="../gaurav.jpg"
@@ -202,16 +193,15 @@
             <p class="team-role">Manager | Web Developer</p>
             <a
               href="https://www.linkedin.com/in/gauravkumar004/"
-              class="btn btn-linkedin btn-sm team-linkedin-btn"
+              class="btn btn-linkedin btn-sm"
               target="_blank"
               rel="noopener noreferrer"
             >
-              LinkedIn Profile &rarr;
+              LinkedIn &rarr;
             </a>
           </article>
 
-          <!-- Mohid Ali -->
-          <article class="team-card">
+          <article class="team-member">
             <div class="team-avatar-wrap">
               <div class="team-avatar-letter" aria-label="Mohid Ali initial M">M</div>
             </div>
@@ -219,21 +209,20 @@
             <p class="team-role">ML Developer</p>
             <a
               href="https://www.linkedin.com/in/mohid-ali-04b802434/"
-              class="btn btn-linkedin btn-sm team-linkedin-btn"
+              class="btn btn-linkedin btn-sm"
               target="_blank"
               rel="noopener noreferrer"
             >
-              LinkedIn Profile &rarr;
+              LinkedIn &rarr;
             </a>
           </article>
         </div>
 
-        <!-- Bottom Shared Ownership Motto -->
-        <div class="team-motto-card">
+        <div class="team-motto">
           <div class="section-kicker">Our Culture</div>
           <h2 class="team-motto-title">We&rsquo;re a team. We are all owners. We work together.</h2>
           <p class="team-motto-text">
-            At rsKind, titles never create walls—every member takes ownership of the mission,
+            At rsKind, titles never create walls&mdash;every member takes ownership of the mission,
             contributes across ideas and code, and builds together toward real-world impact.
           </p>
         </div>
@@ -253,6 +242,7 @@
         <a href="../index.html" class="footer-link" data-route="home">Home</a>
         <a href="../about/index.html" class="footer-link" data-route="about">About</a>
         <a href="../services/index.html" class="footer-link" data-route="services">Services</a>
+        <a href="../products/index.html" class="footer-link" data-route="products">Products</a>
         <a href="../contact/index.html" class="footer-link" data-route="contact">Contact</a>
         <a href="../team/index.html" class="footer-link" data-route="team">Team</a>
         <a
@@ -275,6 +265,6 @@
     </div>
   </footer>
 
-  <script src="../app.js?v=20261213"></script>
+  <script src="../app.js?v=20261224"></script>
 </body>
 </html>
